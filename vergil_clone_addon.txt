@@ -55,22 +55,6 @@
 					["children"] = {
 					},
 					["self"] = {
-						["ClassName"] = "proxy",
-						["Name"] = "Soft arrival",
-						["UniqueID"] = "2e7d0155b0904ce5ba28022bd56ff908",
-						["Hide"] = false,
-						["EditorExpand"] = true,
-						["VariableName"] = "Alpha",
-						["Expression"] = "0.4*min(timeex()/0.5,1)",
-						["Axis"] = "",
-						["Additive"] = false,
-						["AffectChildren"] = false,
-					},
-				},
-				[4] = {
-					["children"] = {
-					},
-					["self"] = {
 						["ClassName"] = "custom_animation",
 						["Name"] = "Dance on clone ONLY",
 						["UniqueID"] = "a7d6860450d04ba7824664fac2912b1a",
@@ -86,7 +70,7 @@
 						["Offset"] = 0,
 					},
 				},
-				[5] = {
+				[4] = {
 					["children"] = {
 					},
 					["self"] = {
@@ -102,7 +86,7 @@
 			},
 			["self"] = {
 				["ClassName"] = "model2",
-				["Name"] = "Blue translucent dancing clone",
+				["Name"] = "Dancing clone",
 				["UniqueID"] = "de049b27c19347aca0cc88dc412c5d74",
 				["Hide"] = false,
 				["EditorExpand"] = true,
@@ -112,11 +96,11 @@
 				["Angles"] = Angle(0, 0, 0),
 				["Scale"] = Vector(1, 1, 1),
 				["Size"] = 1,
-				["Color"] = Vector(0.1, 0.45, 1),
-				["Alpha"] = 0.4,
+				["Color"] = Vector(1, 1, 1),
+				["Alpha"] = 1,
 				["BoneMerge"] = false,
-				["Material"] = "models/debug/debugwhite",
-				["NoLighting"] = true,
+				["Material"] = "",
+				["NoLighting"] = false,
 			},
 		},
 		[3] = {
@@ -151,7 +135,7 @@
 	},
 	["self"] = {
 		["ClassName"] = "group",
-		["Name"] = "Vergil blue orbiting clone - add-on only",
+		["Name"] = "Vergil orbiting clone - normal appearance",
 		["UniqueID"] = "efa4a09d916d4a258378f03b3f99b05f",
 		["Hide"] = false,
 		["EditorExpand"] = true,
