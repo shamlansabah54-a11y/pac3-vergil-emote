@@ -112,7 +112,7 @@
 				["UniqueID"] = "c26cbfa1ac75417eb0350b6f40dbdeff",
 				["Hide"] = false,
 				["EditorExpand"] = true,
-				["Path"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/under_spell_loop.ogg",
+				["Path"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/under_spell_2min.ogg",
 				["Volume"] = 0.8,
 				["Pitch"] = 1,
 				["Radius"] = 700,
