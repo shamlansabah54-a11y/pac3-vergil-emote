@@ -1,0 +1,133 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Ground Zeroes | fitted suit",
+				["UniqueID"] = "2c2bffd3213c411ebdd3805785c1c282",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/suitj.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Venom | head",
+				["UniqueID"] = "b9a9ad8f1d304c308bcec38611da7377",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/vhead.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Nu-7 | black beret",
+				["UniqueID"] = "1c533f5c1a224538a417b2d16e9faab0",
+				["Hide"] = false,
+				["Model"] = "models/player/cheddar/mtf/nu7/nu7_officer.mdl",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "headwear=1;headset=1;facewear=2;Gear=1;misc_gear=2;shoulders=1;holsters_right=3;holsters_left=2;",
+				["Materials"] = "engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;;;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy",
+			},
+		},
+		[4] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "Knife class",
+						["UniqueID"] = "0304eba3d1c14e13a93b81ba1b05229a",
+						["Hide"] = false,
+						["Event"] = "weapon_class",
+						["Arguments"] = "knife@@0",
+						["Operator"] = "find simple",
+						["Invert"] = false,
+						["RootOwner"] = true,
+						["AffectChildrenOnly"] = false,
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | rest",
+				["UniqueID"] = "85a41739a0ee4e9cb63245df7ee5d44c",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/augments.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "left arm=0;right arm=0;left hand=0;right hand=0;left remote panels=3;right remote panels=3;glasses=4;",
+			},
+		},
+		[5] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "Knife class",
+						["UniqueID"] = "ff61f97ca8f8461e937de01f0533ff08",
+						["Hide"] = false,
+						["Event"] = "weapon_class",
+						["Arguments"] = "knife@@0",
+						["Operator"] = "find simple",
+						["Invert"] = true,
+						["RootOwner"] = true,
+						["AffectChildrenOnly"] = false,
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | knife selected",
+				["UniqueID"] = "a973e9e2d53140a1a5bdf83ae94f1866",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/augments.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "left arm=1;right arm=0;left hand=0;right hand=0;left remote panels=3;right remote panels=3;glasses=4;",
+			},
+		},
+		[6] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "entity2",
+				["Name"] = "Original body visibility",
+				["UniqueID"] = "98272030e792461aad8831b490e927dd",
+				["Hide"] = false,
+				["NoDraw"] = true,
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Observer | Jensen",
+		["UniqueID"] = "02951d9fa2de4ec5b72da79f04eb6652",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},

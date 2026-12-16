@@ -1,0 +1,69 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Ground Zeroes | fitted suit",
+				["UniqueID"] = "135e8d970da1443f821d4e5abae34feb",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/suit.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Venom | head",
+				["UniqueID"] = "28bca2e41bd744aa8ca0e02289e64ee5",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/vhead.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Nu-7 | black beret",
+				["UniqueID"] = "5c937f0cf89e4fb68c61a3ca86b67c15",
+				["Hide"] = false,
+				["Model"] = "models/player/cheddar/mtf/nu7/nu7_officer.mdl",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "headwear=1;headset=1;facewear=2;Gear=1;misc_gear=2;shoulders=1;holsters_right=3;holsters_left=2;",
+				["Materials"] = "engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;;;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy",
+			},
+		},
+		[4] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "entity2",
+				["Name"] = "Original body visibility",
+				["UniqueID"] = "278ede3129c44701a37290c5870f0cd2",
+				["Hide"] = false,
+				["NoDraw"] = true,
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Observer | Standard",
+		["UniqueID"] = "e9940ab5e0fa46f2b0e68da330a0406f",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},
