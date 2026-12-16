@@ -1,0 +1,54 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Venom Snake | original Sneaking Suit",
+				["UniqueID"] = "92727ec6c0aa4112a5448c4eaf817d76",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/venom_suit.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Nu-7 | black beret",
+				["UniqueID"] = "7871d18af0804289acea37aaeadbfa21",
+				["Hide"] = false,
+				["Model"] = "models/player/cheddar/mtf/nu7/nu7_officer.mdl",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "headwear=1;headset=1;facewear=2;Gear=1;misc_gear=2;shoulders=1;holsters_right=3;holsters_left=2;",
+				["Materials"] = "engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;;;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy",
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "entity2",
+				["Name"] = "Original body visibility",
+				["UniqueID"] = "f5be78597eaf4e47aeef6972ac10a1db",
+				["Hide"] = false,
+				["NoDraw"] = true,
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Observer | Venom only",
+		["UniqueID"] = "4e06ff972ad840a097676bef71b1b220",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},
