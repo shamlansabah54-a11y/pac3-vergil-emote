@@ -1,0 +1,130 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Ground Zeroes | fitted suit",
+				["UniqueID"] = "e24ef36fe8d34d8ca3c9985d1d2531ee",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/suitj.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Venom | head",
+				["UniqueID"] = "4c8edd34cecc4e85829b02db201560bd",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/vhead.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Nu-7 | black beret",
+				["UniqueID"] = "cca30cbf4aea4681b605bb4c78a1c708",
+				["Hide"] = false,
+				["Model"] = "models/player/cheddar/mtf/nu7/nu7_officer.mdl",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+				["ModelModifiers"] = "headwear=1;headset=1;facewear=2;Gear=1;misc_gear=2;shoulders=1;holsters_right=3;holsters_left=2;",
+				["Materials"] = "engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;;;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy",
+			},
+		},
+		[4] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "entity2",
+				["Name"] = "Original body visibility",
+				["UniqueID"] = "e5c1d6d16fd2420cad95ca7c078b115e",
+				["Hide"] = false,
+				["NoDraw"] = true,
+			},
+		},
+		[5] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | arms only",
+				["UniqueID"] = "288efa90396c4c0faaa6852d39a816ab",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/arms_lite.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[6] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "Knife selected",
+						["UniqueID"] = "b6783b082fe247a08d0d80f704ac0b65",
+						["Hide"] = false,
+						["Event"] = "weapon_class",
+						["Arguments"] = "knife@@0",
+						["Operator"] = "find simple",
+						["Invert"] = true,
+						["RootOwner"] = true,
+						["AffectChildrenOnly"] = false,
+					},
+				},
+				[2] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Deploy",
+						["UniqueID"] = "add945be809b412197bd94cbc3a30302",
+						["Hide"] = false,
+						["VariableName"] = "Size",
+						["Expression"] = "min(timeex()*5,1)",
+						["Axis"] = "",
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | wrist",
+				["UniqueID"] = "af37f96fc5fb44fa9ea1774a06126768",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/wrist_lite.zip",
+				["BoneMerge"] = false,
+				["Bone"] = "left forearm",
+				["Position"] = Vector(10, -1, 2.4),
+				["Angles"] = Angle(90, 0, 0),
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Observer | Jensen Lite",
+		["UniqueID"] = "3d212ee25ffd409e8bc7cc9dd0a3caf3",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},
