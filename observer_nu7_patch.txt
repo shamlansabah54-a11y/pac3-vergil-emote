@@ -1,0 +1,100 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "entity2",
+				["Name"] = "Officer | no headwear or sleeves",
+				["UniqueID"] = "e993a22576334e77b0c63759c84cb17a",
+				["Hide"] = false,
+				["NoDraw"] = false,
+				["ModelModifiers"] = "headwear=4;facewear=2;headset=1;",
+				["Materials"] = ";;engine/occlusionproxy;;;;;;;;;;;;;;engine/occlusionproxy;engine/occlusionproxy;engine/occlusionproxy",
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Venom | Nu-7 eye patch",
+				["UniqueID"] = "d6801f51b73b410f8b77cf7d90281300",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/vhead_nu7.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | arms only",
+				["UniqueID"] = "f241d2f254f04acfa8bac5fa1aac0194",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/arms_lite.zip",
+				["BoneMerge"] = true,
+				["Bone"] = "pos_ang",
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+		[4] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "Knife selected",
+						["UniqueID"] = "6beed43b999a4272a336cef5ea6552fb",
+						["Hide"] = false,
+						["Event"] = "weapon_class",
+						["Arguments"] = "knife@@0",
+						["Operator"] = "find simple",
+						["Invert"] = true,
+						["RootOwner"] = true,
+						["AffectChildrenOnly"] = false,
+					},
+				},
+				[2] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Deploy",
+						["UniqueID"] = "9359b8b7c0ab4586b20daaee6a913114",
+						["Hide"] = false,
+						["VariableName"] = "Size",
+						["Expression"] = "min(timeex()*5,1)",
+						["Axis"] = "",
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "model2",
+				["Name"] = "Jensen | wrist",
+				["UniqueID"] = "f36f58cd891243f9af83ac2622af46e6",
+				["Hide"] = false,
+				["Model"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/wrist_lite.zip",
+				["BoneMerge"] = false,
+				["Bone"] = "left forearm",
+				["Position"] = Vector(10, -1, 2.4),
+				["Angles"] = Angle(90, 0, 0),
+				["Size"] = 1,
+				["Scale"] = Vector(1, 1, 1),
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Observer | Nu-7 patch + Jensen",
+		["UniqueID"] = "bbd6c82cbd044d5b9f173ec7924ab6bd",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},
