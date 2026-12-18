@@ -1,0 +1,1058 @@
+[1] = {
+	["children"] = {
+		[1] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "proxy",
+								["Name"] = "Chair appears after pivot",
+								["UniqueID"] = "5c7ff1420d564e3b99c09b82e5d3b399",
+								["Hide"] = false,
+								["VariableName"] = "Alpha",
+								["Expression"] = "clamp((timeex()-0.87)*6,0,1)",
+							},
+						},
+						[2] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "proxy",
+								["Name"] = "Fixed heading",
+								["UniqueID"] = "ecc03b8734564fac9304b645b7b7087e",
+								["Hide"] = false,
+								["VariableName"] = "Angles",
+								["Expression"] = "0,extra1(\"SeatCompass\")+180,0",
+							},
+						},
+						[3] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "proxy",
+								["Name"] = "Fixed offset",
+								["UniqueID"] = "df452113f9a846ad9698c6c6bcebedb6",
+								["Hide"] = false,
+								["VariableName"] = "Position",
+								["Expression"] = "14*cos(rad(extra1(\"SeatCompass\"))),14*sin(rad(extra1(\"SeatCompass\"))),0",
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "model2",
+						["Name"] = "White plastic chair | facing back",
+						["UniqueID"] = "4a38ba164a154c0087a3b4f121ac508d",
+						["Hide"] = false,
+						["Bone"] = "pos_noang",
+						["BoneMerge"] = false,
+						["Model"] = "models/props_urban/plastic_chair001.mdl",
+						["Size"] = 0.91,
+						["Scale"] = Vector(1, 1, 1),
+						["Position"] = Vector(0, 0, 0),
+						["Angles"] = Angle(0, 180, 0),
+					},
+				},
+				[2] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "custom_animation",
+						["Name"] = "Half turn | sit | breathe",
+						["UniqueID"] = "c932f86f4bee438189a32b24a8f5940d",
+						["Hide"] = false,
+						["Data"] = "{\"Type\":\"sequence\",\"Interpolation\":\"linear\",\"RestartFrame\":46,\"FrameData\":[{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.43,\"RR\":3.2,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.19,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-0.99,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-4.5},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-1.44},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.43,\"RR\":3.2,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.19,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-0.99,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":2.27,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-4.5},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-1.44},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.44,\"RR\":2.68,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.51},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.31,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-1.07,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":0.02,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-4.65},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-1.29},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.76},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.95},\"ValveBiped.Bip01_L_Calf\":{\"RU\":17.0},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.94}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.52,\"RR\":-0.69,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.36},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-3.06,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-1.59,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-3.34,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-5.63},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-0.31},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-10.8},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-13.6},\"ValveBiped.Bip01_L_Calf\":{\"RU\":20.57},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-6.86}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.65,\"RR\":-6.86,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.11},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-4.42,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-2.54,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-7.34,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-7.42},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":1.48},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-12.64},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-18.32},\"ValveBiped.Bip01_L_Calf\":{\"RU\":26.94},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-8.51}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.84,\"RR\":-15.46,\"MF\":0.53,\"RF\":0.0,\"MR\":0.22},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-6.28,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-3.82,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-11.27,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-9.85},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":3.91},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-14.98},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-24.28},\"ValveBiped.Bip01_L_Calf\":{\"RU\":34.97},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-10.58}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.06,\"RR\":-26.12,\"MF\":0.53,\"RF\":0.0,\"MR\":0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-8.45,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-5.33,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-14.34,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-12.69},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":6.75},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-17.2},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-29.96},\"ValveBiped.Bip01_L_Calf\":{\"RU\":42.63},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-12.56}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.28,\"RR\":-38.44,\"MF\":0.53,\"RF\":0.0,\"MR\":0.71},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-10.7,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-6.88,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-15.85,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-15.63},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":9.69},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-18.51},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-33.31},\"ValveBiped.Bip01_L_Calf\":{\"RU\":47.14},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-13.72}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.49,\"RR\":-52.06,\"MF\":0.53,\"RF\":0.0,\"MR\":0.65},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-12.75,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-8.3,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-15.44,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-18.3},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":12.36},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-18.13},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-32.34},\"ValveBiped.Bip01_L_Calf\":{\"RU\":45.83},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-13.38}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.64,\"RR\":-66.6,\"MF\":0.53,\"RF\":0.0,\"MR\":0.32},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-14.29,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-9.37,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-13.2,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-20.33},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":14.39},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-15.72},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-26.18},\"ValveBiped.Bip01_L_Calf\":{\"RU\":37.53},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-11.24}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.72,\"RR\":-81.69,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.24},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-15.1,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-9.93,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-9.67,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-21.39},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":15.45},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-11.65},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.54},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-7.94},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-15.79},\"ValveBiped.Bip01_L_Calf\":{\"RU\":23.52},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-7.63}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.72,\"RR\":-96.94,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.89},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-15.05,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-9.89,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-5.62,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-21.32},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-12.2},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":15.38},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-7.88},\"ValveBiped.Bip01_R_Calf\":{\"RU\":18.49},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-10.25},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.63,\"RR\":-111.98,\"MF\":0.53,\"RF\":0.0,\"MR\":-1.43},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-14.14,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-9.26,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":-1.82,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-20.13},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-16.11},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":14.19},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-17.88},\"ValveBiped.Bip01_R_Calf\":{\"RU\":31.96},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-13.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.46,\"RR\":-126.43,\"MF\":0.53,\"RF\":0.0,\"MR\":-1.74},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-12.52,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-8.14,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":1.12,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-18.01},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-18.28},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":12.07},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-23.43},\"ValveBiped.Bip01_R_Calf\":{\"RU\":39.45},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-15.66},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.25,\"RR\":-139.91,\"MF\":0.53,\"RF\":0.0,\"MR\":-1.76},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-10.44,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-6.7,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":2.79,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-15.29},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-18.43},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":9.35},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-23.8},\"ValveBiped.Bip01_R_Calf\":{\"RU\":39.95},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-15.79},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.03,\"RR\":-152.06,\"MF\":0.53,\"RF\":0.0,\"MR\":-1.55},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-8.18,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-5.14,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-12.34},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-16.96},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":6.4},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-20.06},\"ValveBiped.Bip01_R_Calf\":{\"RU\":34.9},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-14.49},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.81,\"RR\":-162.48,\"MF\":0.53,\"RF\":0.0,\"MR\":-1.24},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-6.04,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-3.65,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-9.53},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-14.69},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":3.59},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-14.24},\"ValveBiped.Bip01_R_Calf\":{\"RU\":27.06},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-12.46},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.63,\"RR\":-170.81,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.92},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-4.23,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-2.4,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-7.17},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-12.39},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":1.23},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-8.37},\"ValveBiped.Bip01_R_Calf\":{\"RU\":19.15},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-10.42},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.5,\"RR\":-176.67,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.67},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.93,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-1.5,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-5.47},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-10.63},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-0.47},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-3.86},\"ValveBiped.Bip01_R_Calf\":{\"RU\":13.07},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-8.85},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.44,\"RR\":-179.68,\"MF\":0.53,\"RF\":0.0,\"MR\":-0.54},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.26,\"RU\":0.0},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.0},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-1.04,\"RU\":3.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.07,\"RU\":-0.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-4.59},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.7},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-1.35},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.62,\"RF\":19.08,\"RU\":-1.49},\"ValveBiped.Bip01_R_Calf\":{\"RU\":9.88},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.18,\"RF\":-4.95,\"RU\":-8.03},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.01,\"RF\":-3.57,\"RU\":-10.54},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.45},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.16,\"RF\":-1.08,\"RU\":-5.8}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.49,\"RR\":-180.0,\"MF\":0.58,\"RF\":-0.05,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.19,\"RF\":-2.18,\"RU\":-0.02},\"ValveBiped.Bip01_Spine1\":{\"RU\":0.23},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-0.99,\"RU\":3.94},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.88,\"RF\":3.06,\"RU\":-0.29},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.14,\"RF\":-2.09,\"RU\":-7.79},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.64,\"RF\":-15.79,\"RU\":-4.62},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.15,\"RF\":4.17,\"RU\":-5.67},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.57,\"RF\":2.07,\"RU\":-8.06},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.68,\"RF\":26.1,\"RU\":-1.56},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":0.0,\"RF\":0.0,\"RU\":-9.6},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.22,\"RF\":-7.52,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.6,\"RF\":19.03,\"RU\":-1.66},\"ValveBiped.Bip01_R_Calf\":{\"RU\":10.0},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-8.08,\"RF\":-4.92,\"RU\":-7.95},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.03,\"RF\":-3.59,\"RU\":-10.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":16.89},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.2,\"RF\":-1.06,\"RU\":-5.81}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-0.87,\"RR\":-180.0,\"MF\":0.93,\"RF\":-0.37,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.18,\"RF\":-2.13,\"RU\":-0.12},\"ValveBiped.Bip01_Spine1\":{\"RU\":1.68},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.16,\"RF\":-0.96,\"RU\":4.85},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.85,\"RF\":2.98,\"RU\":-0.98},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":4.1,\"RF\":-2.07,\"RU\":-7.77},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.65,\"RF\":-15.82,\"RU\":-5.43},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.0,\"RF\":-0.06,\"RU\":-9.83},\"ValveBiped.Bip01_R_Hand\":{\"RR\":-0.05,\"RF\":3.91,\"RU\":-5.78},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.54,\"RF\":2.06,\"RU\":-8.02},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.71,\"RF\":26.13,\"RU\":-2.36},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.0,\"RF\":0.0,\"RU\":-9.83},\"ValveBiped.Bip01_L_Hand\":{\"RR\":2.08,\"RF\":-7.2,\"RU\":-5.35},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.49,\"RF\":18.74,\"RU\":-4.36},\"ValveBiped.Bip01_R_Calf\":{\"RU\":12.96},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-7.41,\"RF\":-4.76,\"RU\":-8.03},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.19,\"RF\":-3.7,\"RU\":-13.37},\"ValveBiped.Bip01_L_Calf\":{\"RU\":19.68},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.48,\"RF\":-0.91,\"RU\":-5.91}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-1.56,\"RR\":-180.0,\"MF\":1.55,\"RF\":-0.96,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.18,\"RF\":-2.03,\"RU\":-0.31},\"ValveBiped.Bip01_Spine1\":{\"RU\":4.3},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.15,\"RF\":-0.92,\"RU\":6.49},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.82,\"RF\":2.85,\"RU\":-2.21},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":3.87,\"RF\":-1.99,\"RU\":-7.67},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.7,\"RF\":-16.0,\"RU\":-7.01},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.01,\"RF\":-0.38,\"RU\":-11.01},\"ValveBiped.Bip01_R_Hand\":{\"RR\":0.47,\"RF\":2.57,\"RU\":-6.31},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.36,\"RF\":2.0,\"RU\":-7.84},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":20.85,\"RF\":26.25,\"RU\":-3.87},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.01,\"RF\":0.02,\"RU\":-10.98},\"ValveBiped.Bip01_L_Hand\":{\"RR\":1.39,\"RF\":-5.55,\"RU\":-5.33},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.3,\"RF\":18.2,\"RU\":-9.23},\"ValveBiped.Bip01_R_Calf\":{\"RU\":18.3},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-6.21,\"RF\":-4.46,\"RU\":-8.16},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.47,\"RF\":-3.9,\"RU\":-17.8},\"ValveBiped.Bip01_L_Calf\":{\"RU\":24.73},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-0.98,\"RF\":-0.63,\"RU\":-6.06}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-2.51,\"RR\":-180.0,\"MF\":2.41,\"RF\":-1.77,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.16,\"RF\":-1.9,\"RU\":-0.57},\"ValveBiped.Bip01_Spine1\":{\"RU\":7.8},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.14,\"RF\":-0.86,\"RU\":8.65},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.76,\"RF\":2.66,\"RU\":-3.84},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":3.47,\"RF\":-1.84,\"RU\":-7.49},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.8,\"RF\":-16.3,\"RU\":-9.18},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.02,\"RF\":-0.94,\"RU\":-13.1},\"ValveBiped.Bip01_R_Hand\":{\"RR\":1.37,\"RF\":0.21,\"RU\":-7.26},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-3.04,\"RF\":1.89,\"RU\":-7.5},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":21.09,\"RF\":26.48,\"RU\":-5.93},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.02,\"RF\":0.05,\"RU\":-13.02},\"ValveBiped.Bip01_L_Hand\":{\"RR\":0.17,\"RF\":-2.64,\"RU\":-5.29},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":-0.03,\"RF\":17.46,\"RU\":-15.87},\"ValveBiped.Bip01_R_Calf\":{\"RU\":25.53},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-4.55,\"RF\":-4.05,\"RU\":-8.29},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-1.85,\"RF\":-4.17,\"RU\":-23.82},\"ValveBiped.Bip01_L_Calf\":{\"RU\":31.56},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-1.67,\"RF\":-0.26,\"RU\":-6.23}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-3.67,\"RR\":-180.0,\"MF\":3.46,\"RF\":-2.76,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.15,\"RF\":-1.73,\"RU\":-0.88},\"ValveBiped.Bip01_Spine1\":{\"RU\":11.8},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.13,\"RF\":-0.78,\"RU\":11.09},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.7,\"RF\":2.43,\"RU\":-5.64},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":2.92,\"RF\":-1.64,\"RU\":-7.25},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-21.92,\"RF\":-16.73,\"RU\":-11.68},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.04,\"RF\":-1.72,\"RU\":-15.98},\"ValveBiped.Bip01_R_Hand\":{\"RR\":2.63,\"RF\":-3.06,\"RU\":-8.57},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-2.61,\"RF\":1.74,\"RU\":-7.05},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":21.43,\"RF\":26.79,\"RU\":-8.27},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.04,\"RF\":0.1,\"RU\":-15.84},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-1.51,\"RF\":1.37,\"RU\":-5.24},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":0.3,\"RF\":16.55,\"RU\":-23.77},\"ValveBiped.Bip01_R_Calf\":{\"RU\":34.03},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-2.53,\"RF\":-3.55,\"RU\":-8.33},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-2.33,\"RF\":-4.51,\"RU\":-30.97},\"ValveBiped.Bip01_L_Calf\":{\"RU\":39.58},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-2.51,\"RF\":0.2,\"RU\":-6.3}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-4.99,\"RR\":-180.0,\"MF\":4.65,\"RF\":-3.88,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.13,\"RF\":-1.55,\"RU\":-1.24},\"ValveBiped.Bip01_Spine1\":{\"RU\":15.8},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.11,\"RF\":-0.7,\"RU\":13.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.62,\"RF\":2.17,\"RU\":-7.31},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":2.24,\"RF\":-1.39,\"RU\":-6.94},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-22.08,\"RF\":-17.25,\"RU\":-14.16},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.06,\"RF\":-2.68,\"RU\":-19.54},\"ValveBiped.Bip01_R_Hand\":{\"RR\":4.18,\"RF\":-7.09,\"RU\":-10.19},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-2.07,\"RF\":1.55,\"RU\":-6.48},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":21.85,\"RF\":27.18,\"RU\":-10.55},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.05,\"RF\":0.15,\"RU\":-19.32},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-3.6,\"RF\":6.34,\"RU\":-5.19},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":0.68,\"RF\":15.53,\"RU\":-32.39},\"ValveBiped.Bip01_R_Calf\":{\"RU\":43.09},\"ValveBiped.Bip01_R_Foot\":{\"RR\":-0.22,\"RF\":-2.99,\"RU\":-8.12},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-2.86,\"RF\":-4.89,\"RU\":-38.74},\"ValveBiped.Bip01_L_Calf\":{\"RU\":48.08},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-3.46,\"RF\":0.72,\"RU\":-6.14}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-6.42,\"RR\":-180.0,\"MF\":5.94,\"RF\":-5.09,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.12,\"RF\":-1.34,\"RU\":-1.63},\"ValveBiped.Bip01_Spine1\":{\"RU\":19.3},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.1,\"RF\":-0.61,\"RU\":15.35},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.54,\"RF\":1.88,\"RU\":-8.54},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":1.45,\"RF\":-1.09,\"RU\":-6.59},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-22.27,\"RF\":-17.86,\"RU\":-16.24},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.08,\"RF\":-3.79,\"RU\":-23.68},\"ValveBiped.Bip01_R_Hand\":{\"RR\":5.99,\"RF\":-11.78,\"RU\":-12.07},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-1.45,\"RF\":1.34,\"RU\":-5.83},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":22.34,\"RF\":27.63,\"RU\":-12.41},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.08,\"RF\":0.21,\"RU\":-23.37},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-6.02,\"RF\":12.11,\"RU\":-5.12},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":1.08,\"RF\":14.41,\"RU\":-41.15},\"ValveBiped.Bip01_R_Calf\":{\"RU\":51.92},\"ValveBiped.Bip01_R_Foot\":{\"RR\":2.27,\"RF\":-2.37,\"RU\":-7.51},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-3.44,\"RF\":-5.31,\"RU\":-46.57},\"ValveBiped.Bip01_L_Calf\":{\"RU\":56.31},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-4.49,\"RF\":1.28,\"RU\":-5.58}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-7.91,\"RR\":-180.0,\"MF\":7.29,\"RF\":-6.36,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.1,\"RF\":-1.13,\"RU\":-2.04},\"ValveBiped.Bip01_Spine1\":{\"RU\":21.87},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.08,\"RF\":-0.51,\"RU\":16.51},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.46,\"RF\":1.59,\"RU\":-9.08},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":0.57,\"RF\":-0.77,\"RU\":-6.2},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-22.47,\"RF\":-18.53,\"RU\":-17.63},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.11,\"RF\":-5.03,\"RU\":-28.28},\"ValveBiped.Bip01_R_Hand\":{\"RR\":7.99,\"RF\":-17.0,\"RU\":-14.16},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-0.76,\"RF\":1.1,\"RU\":-5.1},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":22.88,\"RF\":28.12,\"RU\":-13.54},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.1,\"RF\":0.28,\"RU\":-27.88},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-8.72,\"RF\":18.52,\"RU\":-5.04},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":1.51,\"RF\":13.26,\"RU\":-49.52},\"ValveBiped.Bip01_R_Calf\":{\"RU\":59.88},\"ValveBiped.Bip01_R_Foot\":{\"RR\":4.86,\"RF\":-1.73,\"RU\":-6.37},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-4.05,\"RF\":-5.74,\"RU\":-53.97},\"ValveBiped.Bip01_L_Calf\":{\"RU\":63.64},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-5.57,\"RF\":1.87,\"RU\":-4.49}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-9.41,\"RR\":-180.0,\"MF\":8.64,\"RF\":-7.63,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.08,\"RF\":-0.92,\"RU\":-2.44},\"ValveBiped.Bip01_Spine1\":{\"RU\":23.27},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.07,\"RF\":-0.42,\"RU\":16.76},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.37,\"RF\":1.29,\"RU\":-8.8},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-0.37,\"RF\":-0.41,\"RU\":-5.78},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-22.7,\"RF\":-19.26,\"RU\":-18.17},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.14,\"RF\":-6.37,\"RU\":-33.24},\"ValveBiped.Bip01_R_Hand\":{\"RR\":10.16,\"RF\":-22.62,\"RU\":-16.41},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":-0.01,\"RF\":0.84,\"RU\":-4.31},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":23.46,\"RF\":28.66,\"RU\":-13.81},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.13,\"RF\":0.36,\"RU\":-32.73},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-11.62,\"RF\":25.44,\"RU\":-4.96},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":1.93,\"RF\":12.09,\"RU\":-57.12},\"ValveBiped.Bip01_R_Calf\":{\"RU\":66.52},\"ValveBiped.Bip01_R_Foot\":{\"RR\":7.47,\"RF\":-1.09,\"RU\":-4.68},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-4.65,\"RF\":-6.17,\"RU\":-60.6},\"ValveBiped.Bip01_L_Calf\":{\"RU\":69.65},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-6.65,\"RF\":2.46,\"RU\":-2.86}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-10.86,\"RR\":-180.0,\"MF\":9.95,\"RF\":-8.86,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.06,\"RF\":-0.72,\"RU\":-2.84},\"ValveBiped.Bip01_Spine1\":{\"RU\":23.52},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.05,\"RF\":-0.32,\"RU\":16.15},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.29,\"RF\":1.0,\"RU\":-7.76},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-1.36,\"RF\":-0.05,\"RU\":-5.33},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-22.93,\"RF\":-20.03,\"RU\":-17.91},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.17,\"RF\":-7.77,\"RU\":-38.45},\"ValveBiped.Bip01_R_Hand\":{\"RR\":12.42,\"RF\":-28.52,\"RU\":-18.77},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":0.78,\"RF\":0.57,\"RU\":-3.48},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":24.07,\"RF\":29.23,\"RU\":-13.27},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.16,\"RF\":0.44,\"RU\":-37.82},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-14.67,\"RF\":32.69,\"RU\":-4.87},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":2.35,\"RF\":10.96,\"RU\":-63.75},\"ValveBiped.Bip01_R_Calf\":{\"RU\":71.7},\"ValveBiped.Bip01_R_Foot\":{\"RR\":10.01,\"RF\":-0.46,\"RU\":-2.53},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-5.24,\"RF\":-6.59,\"RU\":-66.29},\"ValveBiped.Bip01_L_Calf\":{\"RU\":74.22},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-7.71,\"RF\":3.03,\"RU\":-0.76}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-12.23,\"RR\":-180.0,\"MF\":11.19,\"RF\":-10.02,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.05,\"RF\":-0.52,\"RU\":-3.21},\"ValveBiped.Bip01_Spine1\":{\"RU\":22.89},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.04,\"RF\":-0.24,\"RU\":14.91},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.21,\"RF\":0.73,\"RU\":-6.18},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-2.38,\"RF\":0.33,\"RU\":-4.88},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-23.17,\"RF\":-20.81,\"RU\":-17.07},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.2,\"RF\":-9.21,\"RU\":-43.79},\"ValveBiped.Bip01_R_Hand\":{\"RR\":14.75,\"RF\":-34.57,\"RU\":-21.2},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":1.58,\"RF\":0.29,\"RU\":-2.63},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":24.7,\"RF\":29.81,\"RU\":-12.14},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.19,\"RF\":0.52,\"RU\":-43.04},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-17.8,\"RF\":40.14,\"RU\":-4.79},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":2.74,\"RF\":9.89,\"RU\":-69.36},\"ValveBiped.Bip01_R_Calf\":{\"RU\":75.55},\"ValveBiped.Bip01_R_Foot\":{\"RR\":12.39,\"RF\":0.13,\"RU\":-0.1},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-5.8,\"RF\":-6.99,\"RU\":-71.01},\"ValveBiped.Bip01_L_Calf\":{\"RU\":77.49},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-8.69,\"RF\":3.57,\"RU\":1.62}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-13.45,\"RR\":-180.0,\"MF\":12.29,\"RF\":-11.06,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.03,\"RF\":-0.35,\"RU\":-3.55},\"ValveBiped.Bip01_Spine1\":{\"RU\":21.73},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.03,\"RF\":-0.16,\"RU\":13.35},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.14,\"RF\":0.49,\"RU\":-4.36},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-3.41,\"RF\":0.71,\"RU\":-4.42},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-23.41,\"RF\":-21.6,\"RU\":-15.97},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.23,\"RF\":-10.66,\"RU\":-49.16},\"ValveBiped.Bip01_R_Hand\":{\"RR\":17.09,\"RF\":-40.65,\"RU\":-23.64},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":2.39,\"RF\":0.01,\"RU\":-1.78},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":25.33,\"RF\":30.39,\"RU\":-10.74},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.22,\"RF\":0.6,\"RU\":-48.29},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-20.94,\"RF\":47.62,\"RU\":-4.7},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.08,\"RF\":8.94,\"RU\":-73.98},\"ValveBiped.Bip01_R_Calf\":{\"RU\":78.32},\"ValveBiped.Bip01_R_Foot\":{\"RR\":14.53,\"RF\":0.65,\"RU\":2.34},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-6.29,\"RF\":-7.34,\"RU\":-74.84},\"ValveBiped.Bip01_L_Calf\":{\"RU\":79.76},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-9.58,\"RF\":4.05,\"RU\":4.01}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-14.48,\"RR\":-180.0,\"MF\":13.22,\"RF\":-11.94,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.02,\"RF\":-0.2,\"RU\":-3.83},\"ValveBiped.Bip01_Spine1\":{\"RU\":20.46},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.01,\"RF\":-0.09,\"RU\":11.8},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.08,\"RF\":0.29,\"RU\":-2.62},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-4.42,\"RF\":1.09,\"RU\":-3.97},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-23.64,\"RF\":-22.37,\"RU\":-14.94},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.27,\"RF\":-12.08,\"RU\":-54.44},\"ValveBiped.Bip01_R_Hand\":{\"RR\":19.4,\"RF\":-46.64,\"RU\":-26.04},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":3.19,\"RF\":-0.26,\"RU\":-0.94},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":25.96,\"RF\":30.96,\"RU\":-9.42},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.25,\"RF\":0.68,\"RU\":-53.46},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-24.04,\"RF\":54.98,\"RU\":-4.61},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.38,\"RF\":8.14,\"RU\":-77.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":80.32},\"ValveBiped.Bip01_R_Foot\":{\"RR\":16.33,\"RF\":1.1,\"RU\":4.53},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-6.71,\"RF\":-7.64,\"RU\":-77.86},\"ValveBiped.Bip01_L_Calf\":{\"RU\":81.31},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-10.32,\"RF\":4.46,\"RU\":6.18}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.27,\"RR\":-180.0,\"MF\":13.94,\"RF\":-12.61,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.01,\"RF\":-0.09,\"RU\":-4.04},\"ValveBiped.Bip01_Spine1\":{\"RU\":19.36},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.01,\"RF\":-0.04,\"RU\":10.53},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.04,\"RF\":0.13,\"RU\":-1.2},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-5.39,\"RF\":1.45,\"RU\":-3.54},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-23.87,\"RF\":-23.12,\"RU\":-14.23},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.3,\"RF\":-13.45,\"RU\":-59.53},\"ValveBiped.Bip01_R_Hand\":{\"RR\":21.61,\"RF\":-52.41,\"RU\":-28.35},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":3.95,\"RF\":-0.53,\"RU\":-0.14},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":26.56,\"RF\":31.51,\"RU\":-8.43},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.27,\"RF\":0.75,\"RU\":-58.44},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-27.02,\"RF\":62.08,\"RU\":-4.53},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.6,\"RF\":7.52,\"RU\":-80.42},\"ValveBiped.Bip01_R_Calf\":{\"RU\":81.71},\"ValveBiped.Bip01_R_Foot\":{\"RR\":17.71,\"RF\":1.44,\"RU\":6.27},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.03,\"RF\":-7.87,\"RU\":-80.09},\"ValveBiped.Bip01_L_Calf\":{\"RU\":82.37},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-10.9,\"RF\":4.77,\"RU\":7.88}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.77,\"RR\":-180.0,\"MF\":14.39,\"RF\":-13.04,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":-0.0,\"RF\":-0.02,\"RU\":-4.18},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.65},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.01,\"RU\":9.7},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.01,\"RF\":0.03,\"RU\":-0.29},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-6.3,\"RF\":1.79,\"RU\":-3.13},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.08,\"RF\":-23.83,\"RU\":-14.03},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.32,\"RF\":-14.74,\"RU\":-64.32},\"ValveBiped.Bip01_R_Hand\":{\"RR\":23.7,\"RF\":-57.83,\"RU\":-30.52},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":4.67,\"RF\":-0.78,\"RU\":0.62},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":27.12,\"RF\":32.03,\"RU\":-7.97},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.3,\"RF\":0.83,\"RU\":-63.13},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-29.82,\"RF\":68.75,\"RU\":-4.45},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.75,\"RF\":7.13,\"RU\":-82.13},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.55},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.57,\"RF\":1.65,\"RU\":7.38},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.24,\"RF\":-8.01,\"RU\":-81.48},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.01},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.26,\"RF\":4.97,\"RU\":8.97}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.93,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-0.01},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-7.14,\"RF\":2.1,\"RU\":-2.76},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.28,\"RF\":-24.47,\"RU\":-14.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.35,\"RF\":-15.92,\"RU\":-68.7},\"ValveBiped.Bip01_R_Hand\":{\"RR\":25.61,\"RF\":-62.79,\"RU\":-32.51},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":5.33,\"RF\":-1.0,\"RU\":1.32},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":27.63,\"RF\":32.5,\"RU\":-8.14},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.32,\"RF\":0.89,\"RU\":-67.41},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-32.38,\"RF\":74.85,\"RU\":-4.38},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.89,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-0.21},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-7.87,\"RF\":2.37,\"RU\":-2.43},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.45,\"RF\":-25.03,\"RU\":-15.09},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.37,\"RF\":-16.96,\"RU\":-72.55},\"ValveBiped.Bip01_R_Hand\":{\"RR\":27.29,\"RF\":-67.15,\"RU\":-34.26},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":5.91,\"RF\":-1.2,\"RU\":1.93},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":28.09,\"RF\":32.92,\"RU\":-8.58},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.35,\"RF\":0.95,\"RU\":-71.18},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-34.64,\"RF\":80.23,\"RU\":-4.31},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.8,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-0.61},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-8.49,\"RF\":2.6,\"RU\":-2.16},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.6,\"RF\":-25.51,\"RU\":-15.63},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.39,\"RF\":-17.83,\"RU\":-75.77},\"ValveBiped.Bip01_R_Hand\":{\"RR\":28.69,\"RF\":-70.81,\"RU\":-35.73},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":6.4,\"RF\":-1.37,\"RU\":2.44},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":28.47,\"RF\":33.27,\"RU\":-8.95},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.36,\"RF\":1.0,\"RU\":-74.33},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-36.53,\"RF\":84.72,\"RU\":-4.26},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.68,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-1.16},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-8.96,\"RF\":2.78,\"RU\":-1.95},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.71,\"RF\":-25.87,\"RU\":-16.05},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.41,\"RF\":-18.5,\"RU\":-78.25},\"ValveBiped.Bip01_R_Hand\":{\"RR\":29.77,\"RF\":-73.62,\"RU\":-36.85},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":6.77,\"RF\":-1.5,\"RU\":2.83},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":28.76,\"RF\":33.54,\"RU\":-9.23},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.38,\"RF\":1.04,\"RU\":-76.75},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-37.98,\"RF\":88.17,\"RU\":-4.22},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.54,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-1.78},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.27,\"RF\":2.89,\"RU\":-1.81},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.78,\"RF\":-26.11,\"RU\":-16.33},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-18.94,\"RU\":-79.88},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.48,\"RF\":-75.46,\"RU\":-37.59},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.02,\"RF\":-1.58,\"RU\":3.09},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":28.95,\"RF\":33.72,\"RU\":-9.41},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.06,\"RU\":-78.35},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-38.93,\"RF\":90.44,\"RU\":-4.19},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.4,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-2.43},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.55},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.22,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.0},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.32,\"RF\":91.38,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.27,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.04},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.16,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.55},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.08,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.89},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":18.0,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.0},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.75},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.69},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.38},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.48},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.48},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.98},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.87},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.65},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.27},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.68},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":19.07},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.94},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.75},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.2},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.75},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.98},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.87},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.65},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.27},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.68},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.75},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.69},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.38},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.48},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.48},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.0},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.1},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.19},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.63},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-2.02},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":2.93},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":17.86},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.01},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.35},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-2.23},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":2.72},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":17.77},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":8.94},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.25},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-2.3},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":2.65},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":17.86},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.01},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.35},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-2.23},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":2.72},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.1},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.19},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-3.63},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-2.03},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":2.92},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}},{\"FrameRate\":2.857143,\"BoneInfo\":{\"ValveBiped.Bip01_Pelvis\":{\"MU\":-15.06,\"RR\":-180.0,\"MF\":14.53,\"RF\":-13.17,\"MR\":-0.53},\"ValveBiped.Bip01_Spine\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.22},\"ValveBiped.Bip01_Spine1\":{\"RU\":18.42},\"ValveBiped.Bip01_Spine2\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":9.44},\"ValveBiped.Bip01_Spine4\":{},\"ValveBiped.Bip01_Head1\":{\"RR\":0.0,\"RF\":-0.0,\"RU\":-4.0},\"ValveBiped.Bip01_R_Clavicle\":{\"RR\":-9.4,\"RF\":2.94,\"RU\":-1.75},\"ValveBiped.Bip01_R_UpperArm\":{\"RR\":-24.81,\"RF\":-26.21,\"RU\":-16.44},\"ValveBiped.Bip01_R_Forearm\":{\"RR\":-0.42,\"RF\":-19.12,\"RU\":-80.56},\"ValveBiped.Bip01_R_Hand\":{\"RR\":30.78,\"RF\":-76.23,\"RU\":-37.9},\"ValveBiped.Bip01_L_Clavicle\":{\"RR\":7.12,\"RF\":-1.62,\"RU\":3.2},\"ValveBiped.Bip01_L_UpperArm\":{\"RR\":29.03,\"RF\":33.79,\"RU\":-9.49},\"ValveBiped.Bip01_L_Forearm\":{\"RR\":-0.39,\"RF\":1.07,\"RU\":-79.01},\"ValveBiped.Bip01_L_Hand\":{\"RR\":-39.33,\"RF\":91.39,\"RU\":-4.18},\"ValveBiped.Bip01_R_Thigh\":{\"RR\":3.79,\"RF\":7.01,\"RU\":-82.67},\"ValveBiped.Bip01_R_Calf\":{\"RU\":82.82},\"ValveBiped.Bip01_R_Foot\":{\"RR\":18.85,\"RF\":1.72,\"RU\":7.73},\"ValveBiped.Bip01_L_Thigh\":{\"RR\":-7.3,\"RF\":-8.06,\"RU\":-81.92},\"ValveBiped.Bip01_L_Calf\":{\"RU\":83.21},\"ValveBiped.Bip01_L_Foot\":{\"RR\":-11.37,\"RF\":5.03,\"RU\":9.32}}}]}",
+						["AnimationType"] = "sequence",
+						["Interpolation"] = "linear",
+						["StopOnHide"] = true,
+						["Rate"] = 1,
+						["BonePower"] = 1,
+					},
+				},
+				[3] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "sound2",
+						["Name"] = "Bury the Light | 7m20",
+						["UniqueID"] = "6b616c68eded447ba1d3308225be9626",
+						["Hide"] = false,
+						["Bone"] = "pos_ang",
+						["Path"] = "https://github.com/shamlansabah54-a11y/pac3-vergil-emote/raw/refs/heads/main/chair-720-v1.ogg",
+						["Volume"] = 0.18,
+						["Radius"] = 350,
+						["Pitch"] = 1,
+						["PlayCount"] = 0,
+						["StopOnHide"] = true,
+						["PauseOnHide"] = false,
+						["Overlapping"] = false,
+						["Doppler"] = false,
+					},
+				},
+				[4] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "proxy",
+								["Name"] = "Cancel body yaw",
+								["UniqueID"] = "fdab149b7d61408098e46ef51806bc85",
+								["Hide"] = false,
+								["VariableName"] = "Angles",
+								["Expression"] = "0,extra1(\"SeatCompass\")-owner_eye_angle_yaw()*90,0",
+								["PlayerAngles"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "entity2",
+						["Name"] = "Seated orientation",
+						["UniqueID"] = "c1b6999d3646435889f70c829a370f36",
+						["Hide"] = false,
+						["Model"] = "",
+						["InverseKinematics"] = false,
+						["Angles"] = Angle(0, 0, 0),
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "Chair toggle",
+				["UniqueID"] = "3e6e016340ff4cc6b4afc0a8eb8b7632",
+				["Hide"] = false,
+				["Event"] = "command",
+				["Operator"] = "equal",
+				["Arguments"] = "chair@@0@@0",
+				["Invert"] = true,
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[2] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "proxy",
+				["Name"] = "SeatCompass",
+				["UniqueID"] = "45b99525c21f4a26bcbf36a86fecdad8",
+				["Hide"] = false,
+				["VariableName"] = "Hide",
+				["Expression"] = "0",
+				["Extra1"] = "if_event(\"Chair toggle\",0,1)==0 and owner_eye_angle_yaw()*90 or (extra1() or owner_eye_angle_yaw()*90)",
+				["PlayerAngles"] = true,
+				["AffectChildren"] = true,
+			},
+		},
+		[3] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFmode",
+				["UniqueID"] = "daa23f7765ad4d189516f12468283b4f",
+				["Hide"] = false,
+				["Event"] = "command",
+				["Arguments"] = "hf@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[4] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFmouse_left",
+				["UniqueID"] = "5fe4a44b2e014fbd819eb15e209a2e49",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "mouse_left@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[5] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFspace",
+				["UniqueID"] = "2a95fcd6e49a49abb3fc876c35b9e8d3",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "space@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[6] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFlalt",
+				["UniqueID"] = "cd920a5ea356419a9d87655c98e151e0",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "lalt@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[7] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFw",
+				["UniqueID"] = "d6edb40b3b194666817afadecb2826d9",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "w@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[8] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFa",
+				["UniqueID"] = "dcf2f81425824d2a9af38de77c897c85",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "a@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[9] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFs",
+				["UniqueID"] = "09095b260ca7464285dfdb12746f8b25",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "s@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[10] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFd",
+				["UniqueID"] = "36f294d42b7d4630a8cf6bd7eeb4f36a",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "d@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[11] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFlcontrol",
+				["UniqueID"] = "2db8281f86e34fd984d000a59e18a0de",
+				["Hide"] = false,
+				["Event"] = "button",
+				["Arguments"] = "lcontrol@@0@@0@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[12] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFfloor",
+				["UniqueID"] = "dd28d7e0b51c45ec89aa277c9c872dcd",
+				["Hide"] = false,
+				["Event"] = "is_on_ground",
+				["Arguments"] = "0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[13] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "event",
+				["Name"] = "HFwall",
+				["UniqueID"] = "d5a568685e9b473d88a016137badf3f0",
+				["Hide"] = false,
+				["Event"] = "is_touching",
+				["Arguments"] = "-22@@0",
+				["Invert"] = true,
+				["Operator"] = "equal",
+				["RootOwner"] = true,
+				["AffectChildrenOnly"] = true,
+			},
+		},
+		[14] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "proxy",
+				["Name"] = "HFinput",
+				["UniqueID"] = "cbe38b05c41845bdb5767b2c7ce17e50",
+				["Hide"] = false,
+				["VariableName"] = "Hide",
+				["Expression"] = "0",
+				["Extra1"] = "if_event(\"HFmode\",0,1)==1 and not (if_event(\"Chair toggle\",0,1)==1) and 1 or 0",
+				["Extra2"] = "extra1()==1 and if_event(\"HFmouse_left\",0,1)==1 and ((extra2() or 0)+frametime()) or 0",
+				["Extra3"] = "extra1()==1 and if_event(\"HFspace\",0,1)==1 and ((extra3() or 0)+frametime()) or 0",
+				["Extra4"] = "if_event(\"HFfloor\",0,1)==1 and 1 or 0",
+				["Extra5"] = "if_event(\"HFlalt\",0,1)==1 and (if_event(\"HFa\",0,1)==1 and 32 or if_event(\"HFd\",0,1)==1 and 33 or if_event(\"HFs\",0,1)==1 and 34 or if_event(\"HFw\",0,1)==1 and 31 or 0) or 0",
+				["AffectChildren"] = true,
+			},
+		},
+		[15] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "proxy",
+				["Name"] = "HFchain",
+				["UniqueID"] = "4066c2f43396455992cdcbffd7b37493",
+				["Hide"] = false,
+				["VariableName"] = "Hide",
+				["Expression"] = "0",
+				["Extra1"] = "extra1(\"HFinput\")==0 and 5 or (extra2(\"HFinput\")>0 and extra2(\"HFinput\")<=frametime()*1.01 and 0 or min(5,(extra1() or 5)+frametime()))",
+				["Extra2"] = "extra1()==0 and (extra3() or 5) or (extra2() or 5)",
+				["Extra3"] = "extra1()",
+				["Extra4"] = "extra1()==0 and (extra4(\"HFinput\")==1 and 1 or 2) or (extra4() or 1)",
+				["Extra5"] = "extra1()==0 and (extra2()>1.05 and 1 or ((extra5() or 0)>=(extra4()==1 and 6 or 4) and 1 or (extra5() or 0)+1)) or (extra5() or 0)",
+				["AffectChildren"] = true,
+			},
+		},
+		[16] = {
+			["children"] = {
+			},
+			["self"] = {
+				["ClassName"] = "proxy",
+				["Name"] = "HFstate",
+				["UniqueID"] = "14cd4cd092894235a5a13d291cd5599d",
+				["Hide"] = false,
+				["VariableName"] = "Hide",
+				["Expression"] = "0",
+				["Extra1"] = "extra1(\"HFinput\")==0 and 0 or (extra1(\"HFchain\")==0 and (if_event(\"HFlalt\",0,1)==1 and if_event(\"HFw\",0,1)==1 and (extra4(\"HFchain\")==1 and 21 or 23) or if_event(\"HFlalt\",0,1)==1 and if_event(\"HFs\",0,1)==1 and (extra4(\"HFchain\")==1 and 22 or 24) or extra4(\"HFchain\")==2 and (10+extra5(\"HFchain\")) or extra5(\"HFchain\")==5 and extra2(\"HFchain\")>0.36 and 6 or extra5(\"HFchain\")==6 and (extra1() or 0)==6 and 7 or extra5(\"HFchain\")==6 and 1 or extra5(\"HFchain\")) or (extra1() or 0))",
+				["Extra2"] = "extra3(\"HFinput\")>0 and extra3(\"HFinput\")<=frametime()*1.01 and (extra5(\"HFinput\")>0 and extra5(\"HFinput\") or (if_event(\"HFwall\",0,1)==1 and extra4(\"HFinput\")==0 and 35 or 0)) or (extra2() or 0)",
+				["Extra3"] = "extra3(\"HFinput\")>0 and extra3(\"HFinput\")<=frametime()*1.01 and 0 or ((extra3() or 3)+frametime())",
+				["Extra4"] = "extra1()==6 and extra2(\"HFinput\")>0.28 and (if_event(\"HFlcontrol\",0,1)==1 and 9 or 8) or (extra1()==22 and extra2(\"HFinput\")>0.28 and 25 or (extra1()==6 and extra1(\"HFchain\")>0 and (extra4() or 0)>=8 and extra4() or extra1()))",
+				["Extra5"] = "extra1(\"HFinput\")==0 and 0 or (extra3()<0.69 and extra2()>0 and extra2() or (extra1(\"HFchain\")<0.77 and extra4() or 0))",
+				["AffectChildren"] = true,
+			},
+		},
+		[17] = {
+			["children"] = {
+				[1] = {
+					["children"] = {
+					},
+					["self"] = {
+						["ClassName"] = "model2",
+						["Name"] = "HF Blade | mounted Workshop model",
+						["UniqueID"] = "5d84e6783f924ac59f35fc71619c8472",
+						["Hide"] = false,
+						["Bone"] = "pos_ang",
+						["BoneMerge"] = true,
+						["Model"] = "models/weapons/hfblade.mdl",
+						["Size"] = 1,
+					},
+				},
+				[2] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "1 | ryoku_r_c2_t1",
+								["UniqueID"] = "1e8255bb7e1c4adebf3fd5bb47048f09",
+								["Hide"] = false,
+								["SequenceName"] = "ryoku_r_c2_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 1",
+						["UniqueID"] = "e628c470d23c4933bd6e4ea043d35aa7",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==1) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[3] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "2 | wos_ryoku_b_s1_t2",
+								["UniqueID"] = "a374aa5ce79e4ef4bd1deeb4f3f29bbb",
+								["Hide"] = false,
+								["SequenceName"] = "wos_ryoku_b_s1_t2",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 2",
+						["UniqueID"] = "cf3548252383456fa719df78b3aaff53",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==2) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[4] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "3 | b_c3_t2",
+								["UniqueID"] = "13bfb5ac3453448ca4f79b0be2c3ad92",
+								["Hide"] = false,
+								["SequenceName"] = "b_c3_t2",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 3",
+						["UniqueID"] = "4d2c98c9e19748feb7532282d5648418",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==3) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[5] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "4 | judge_b_s2_t1",
+								["UniqueID"] = "9e098393f3e646f9a2bb85385d96d86c",
+								["Hide"] = false,
+								["SequenceName"] = "judge_b_s2_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 4",
+						["UniqueID"] = "d88445d379544a278417d06303e50627",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==4) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[6] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "5 | ryoku_b_right_t2",
+								["UniqueID"] = "3ed4cc522982415c9a05d2b3442e57ad",
+								["Hide"] = false,
+								["SequenceName"] = "ryoku_b_right_t2",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 5",
+						["UniqueID"] = "8b99aee6a5534bce9c3fb45fa89eaccb",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==5) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[7] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "6 | ryoku_r_c4_t1",
+								["UniqueID"] = "278d8e67f454458898befb9842680c64",
+								["Hide"] = false,
+								["SequenceName"] = "ryoku_r_c4_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 6",
+						["UniqueID"] = "05495c1cf1d24fb0843d05eb41b17ed0",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==6) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[8] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "7 | ryoku_b_right_t1",
+								["UniqueID"] = "5ce5b86f6d68454f81e55aea0115b555",
+								["Hide"] = false,
+								["SequenceName"] = "ryoku_b_right_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 7",
+						["UniqueID"] = "ba8a402d867b4bdda8f50ca91b6921eb",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==7) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[9] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "8 | combo32",
+								["UniqueID"] = "c963143c5a9e4216b2e8ec1c2255a02d",
+								["Hide"] = false,
+								["SequenceName"] = "combo32",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 8",
+						["UniqueID"] = "ac59d23ea35c40dc80bd7af61d83a8dd",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==8) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[10] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "9 | slashdown",
+								["UniqueID"] = "7693154759104b85ab6a33a570fa9cb5",
+								["Hide"] = false,
+								["SequenceName"] = "slashdown",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 9",
+						["UniqueID"] = "138fd3e6741249d7a8fa03ddf6dabf76",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==9) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[11] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "11 | phalanx_a_left_t1",
+								["UniqueID"] = "4fff9dc2f6a54c09a1d8c0dbb89edb0f",
+								["Hide"] = false,
+								["SequenceName"] = "phalanx_a_left_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 11",
+						["UniqueID"] = "260804fd097648edbf74c5c7d2b57393",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==11) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[12] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "12 | phalanx_a_right_t1",
+								["UniqueID"] = "c1905b9221024f7492a95c93171161b0",
+								["Hide"] = false,
+								["SequenceName"] = "phalanx_a_right_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 12",
+						["UniqueID"] = "50d9a513dc6847d286771aba546a73cb",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==12) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[13] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "13 | pure_a_s1_t1",
+								["UniqueID"] = "7fa2f51f1aaf4cf797a165a7493ca949",
+								["Hide"] = false,
+								["SequenceName"] = "pure_a_s1_t1",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 13",
+						["UniqueID"] = "8c3ea4da7c9e42198a19a6712cca98e8",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==13) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[14] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "14 | a_combo4",
+								["UniqueID"] = "3a35b732cc854c409b433fec6ee38788",
+								["Hide"] = false,
+								["SequenceName"] = "a_combo4",
+								["Rate"] = 1.35,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 14",
+						["UniqueID"] = "b720497facbe430884e73a1f32017897",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==14) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[15] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "21 | leap",
+								["UniqueID"] = "88d481bcdc1a4281892645fad4658a17",
+								["Hide"] = false,
+								["SequenceName"] = "leap",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 21",
+						["UniqueID"] = "e4ef5acafeb544ec89936667289a1998",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==21) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[16] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "22 | slashup",
+								["UniqueID"] = "f96a8ad825ba48368900a7ace9dd5d91",
+								["Hide"] = false,
+								["SequenceName"] = "slashup",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 22",
+						["UniqueID"] = "502668bff3614a5595c2f4c66322ec86",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==22) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[17] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "23 | leapattack",
+								["UniqueID"] = "a331a687c4c24a83b455cf17b03ad041",
+								["Hide"] = false,
+								["SequenceName"] = "leapattack",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 23",
+						["UniqueID"] = "f3454478e450426b8688c027a5b45d9b",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==23) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[18] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "24 | slashdown",
+								["UniqueID"] = "f619d38412af4cb994e1d1eeeec604b5",
+								["Hide"] = false,
+								["SequenceName"] = "slashdown",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 24",
+						["UniqueID"] = "6dc2024514c3451aa9f687c5cf0c78a2",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==24) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[19] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "25 | slashuph",
+								["UniqueID"] = "b6b5aca8337045ce9cece0df66a2b867",
+								["Hide"] = false,
+								["SequenceName"] = "slashuph",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 25",
+						["UniqueID"] = "a8fd8bb7bba846aa8b21897c055e3c55",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==25) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[20] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "31 | roll_forward",
+								["UniqueID"] = "ea371faa41fb4025aebf3b95486b1e21",
+								["Hide"] = false,
+								["SequenceName"] = "roll_forward",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 31",
+						["UniqueID"] = "d1f6274d6e634f6c84f22602ea5e2aff",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==31) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[21] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "32 | roll_left",
+								["UniqueID"] = "b2aa49fe657f4920be5ea4a6cc7a474b",
+								["Hide"] = false,
+								["SequenceName"] = "roll_left",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 32",
+						["UniqueID"] = "3063dd92572e4d278de344418141a05a",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==32) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[22] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "33 | roll_right",
+								["UniqueID"] = "7e158ba0ed6c4c6bb94345f21c2863a0",
+								["Hide"] = false,
+								["SequenceName"] = "roll_right",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 33",
+						["UniqueID"] = "03ef6f6de4bd46f88fae7971c4c254af",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==33) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[23] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "34 | roll_backward",
+								["UniqueID"] = "f04685024874409b86d6700f5f584b94",
+								["Hide"] = false,
+								["SequenceName"] = "roll_backward",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 34",
+						["UniqueID"] = "e6114b1381764ce6a58eada4fa2c751b",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==34) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+				[24] = {
+					["children"] = {
+						[1] = {
+							["children"] = {
+							},
+							["self"] = {
+								["ClassName"] = "animation",
+								["Name"] = "35 | wos_bs_shared_kick",
+								["UniqueID"] = "789d17cbda0f4491b7e95f584361b9ef",
+								["Hide"] = false,
+								["SequenceName"] = "wos_bs_shared_kick",
+								["Rate"] = 1.15,
+								["Loop"] = false,
+								["OwnerCycle"] = false,
+								["ResetOnHide"] = true,
+							},
+						},
+					},
+					["self"] = {
+						["ClassName"] = "proxy",
+						["Name"] = "Move 35",
+						["UniqueID"] = "06d37dffce2c44ccb0afbc90c4dd6274",
+						["Hide"] = false,
+						["VariableName"] = "Hide",
+						["Expression"] = "(extra5(\"HFstate\")==35) and 0 or 1",
+						["AffectChildren"] = true,
+					},
+				},
+			},
+			["self"] = {
+				["ClassName"] = "proxy",
+				["Name"] = "Sword mode",
+				["UniqueID"] = "85faad71b305438981a0dd20e7a77c4a",
+				["Hide"] = false,
+				["VariableName"] = "Hide",
+				["Expression"] = "(extra1(\"HFinput\")==1) and 0 or 1",
+				["AffectChildren"] = true,
+			},
+		},
+	},
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Chair and HF | pac_event chair 2 | pac_event hf 2",
+		["UniqueID"] = "75532cb68ba1446fbfd2677bee5a32a2",
+		["Hide"] = false,
+		["OwnerName"] = "self",
+	},
+},
